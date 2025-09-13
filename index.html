@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Code Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/monokai.min.css">
+</head>
+<body>
+    <header>
+        <h1>AI-Powered Code Learning and Debugging Platform</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div class="editor-section">
+                <h2>Code Editor</h2>
+                <textarea id="code-editor"></textarea>
+            </div>
+            <div class="controls">
+                <button id="analyze-btn">Analyze Code</button>
+                <button id="debug-btn">Debug Code</button>
+                <button id="generate-exercise-btn">Generate Exercise</button>
+                <button id="tutorial-btn">Start Tutorial</button>
+            </div>
+            <div class="output-section">
+                <h2>Output</h2>
+                <div id="output"></div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/javascript/javascript.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/codeAnalyzer.js"></script>
+    <script src="js/errorDetector.js"></script>
+    <script src="js/exerciseGenerator.js"></script>
+    <script src="js/tutorial.js"></script>
+</body>
+</html>
